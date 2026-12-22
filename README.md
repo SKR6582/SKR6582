@@ -4,6 +4,10 @@
   <img src="cards/about_me.svg" alt="SKR6582 Profile Overview" width="100%" />
 </picture>
 
+<p align="left">
+  <sub>없으니까 만든다 · macOS apps, classroom tools &amp; AI automation · run(milkyway)</sub>
+</p>
+
 ## Pinned Highlights
 
 | Project | Stack | Overview |
@@ -21,41 +25,49 @@
 | Repository | Tech Stack | Description |
 | :--- | :--- | :--- |
 | **[ReadIt](https://github.com/SKR6582/ReadIt)** | `Swift` `SwiftUI` `Vision` | 화면 텍스트 인식 후 원문 위치에 번역을 덮어쓰는 macOS 네이티브 번역 유틸리티 |
-| **[remsleep](https://github.com/SKR6582/remsleep)** | `Swift` `SwiftUI` `IOKit` `Touch ID` | 클램쉘(덮개 닫힘) 상태에서도 백그라운드 프로세스 유지를 위해 절전을 제어하고 내장 디스플레이 밝기를 자동 조절하는 macOS 메뉴 막대 앱 |
+| **remsleep** *(Private)* | `Swift` `SwiftUI` `IOKit` `Touch ID` | 클램쉘(덮개 닫힘) 상태에서도 백그라운드 프로세스 유지를 위해 절전을 제어하고 내장 디스플레이 밝기를 자동 조절하는 macOS 메뉴 막대 앱 |
 | **[Yochiyochi](https://github.com/SKR6582/Yochiyochi)** | `Electron` `React` `TypeScript` | 일본어 문자 학습, 스마트 화이트보드, 번호 뽑기를 통합한 교실용 데스크톱 앱 |
-| **[LingoLens](https://github.com/SKR6582/LingoLens)** | `Swift` `C++` `Vision OCR` | 실시간 화면 캡처 및 OCR 기반 macOS 번역 프로토타입 |
-| **[ScreenDimmer](https://github.com/SKR6582/ScreenDimmer)** | `Swift` | macOS 디스플레이 밝기 및 화면 오버레이 제어 유틸리티 |
+| **LingoLens** *(Private)* | `Swift` `C++` `Vision OCR` | 실시간 화면 캡처 및 OCR 기반 macOS 번역 프로토타입 |
+| **ScreenDimmer** *(Private)* | `Swift` | macOS 디스플레이 밝기 및 화면 오버레이 제어 유틸리티 |
 
 ### 2. Smart Classroom & Web Platforms
 
 | Repository | Tech Stack | Description |
 | :--- | :--- | :--- |
 | **[Classroom_TV_Lite](https://github.com/SKR6582/Classroom_TV_Lite)** | `Python` `HTML/CSS` `JS` | Termux 및 경량 서버 기반 16:9 교실 TV 시간표·급식·공지 대시보드 |
-| **[classroom_v4](https://github.com/SKR6582/classroom_v4)** | `Next.js 15` `TypeScript` | 기능 단위 모듈 구조와 Glass UI를 적용한 교실 TV 및 관리자 대시보드 |
-| **[Classroom_tv-V2](https://github.com/SKR6582/Classroom_tv-V2)** | `Next.js` `React` `TypeScript` | 학교 디지털 사이니지 및 교실 디스플레이 연동 웹 플랫폼 |
-| **[ska_manager](https://github.com/SKR6582/ska_manager)** | `Next.js` `React` `TypeScript` | 독서실 및 스터디룸 좌석 현황 관리·예약 웹 시스템 |
+| **classroom_v4** *(Private)* | `Next.js 15` `TypeScript` | 기능 단위 모듈 구조와 Glass UI를 적용한 교실 TV 및 관리자 대시보드 |
+| **Classroom_tv-V2** *(Private)* | `Next.js` `React` `TypeScript` | 학교 디지털 사이니지 및 교실 디스플레이 연동 웹 플랫폼 |
+| **ska_manager** *(Private)* | `Next.js` `React` `TypeScript` | 독서실 및 스터디룸 좌석 현황 관리·예약 웹 시스템 |
 
 ### 3. AI Agents, LLM & Discord Ecosystem
 
 | Repository | Tech Stack | Description |
 | :--- | :--- | :--- |
-| **[Milky](https://github.com/SKR6582/Milky)** | `TypeScript` `discord.js v14` `PostgreSQL` | OpenAI 스트리밍 응답과 PostgreSQL 저장소 분리를 적용한 Discord 캐릭터 챗봇 |
-| **[DiscordBot-Iro](https://github.com/SKR6582/DiscordBot-Iro)** | `Python` `Py-cord` `LLM API` | 한국어 대화형 AI 디스코드 챗봇 시스템 (`Iro_2025ver` 후속 버전 포함) |
-| **[Hana-Intelligence](https://github.com/SKR6582/Hana-Intelligence)** | `Python` `OpenAI API` | 다중 기능 모듈을 결합한 통합 AI 챗봇 플랫폼 |
-| **[discord_protect](https://github.com/SKR6582/discord_protect)** | `Python` `Py-cord` | 서버 이상 징후 탐지 및 보안 방어용 디스코드 봇 |
-| **[Orbit](https://github.com/SKR6582/Orbit)** | `Python` `Py-cord` | 디스코드 서버 백업, 복구 및 상태 보존 매니저 |
-| **[Vanguard](https://github.com/SKR6582/Vanguard)** | `Python` `Discord API` | 디스코드 서버 운영 개입 및 사용자 신고 처리 자동화 시스템 |
-| **[Persona_Diary](https://github.com/SKR6582/Persona_Diary)** | `Electron` `JavaScript` `Python` | AI 기반 감정 기록 및 캘린더 다이어리 애플리케이션 |
-| **[pycord_MCP](https://github.com/SKR6582/pycord_MCP)** | `Python` `MCP` | Discord 봇 개발 및 제어를 위한 Model Context Protocol 서버 실험 프로젝트 |
+| **Milky** *(Private)* | `TypeScript` `discord.js v14` `PostgreSQL` | OpenAI 스트리밍 응답과 PostgreSQL 저장소 분리를 적용한 Discord 캐릭터 챗봇 |
+| **DiscordBot-Iro** *(Private)* | `Python` `Py-cord` `LLM API` | 한국어 대화형 AI 디스코드 챗봇 시스템 (`Iro_2025ver` 후속 버전 포함) |
+| **Hana-Intelligence** *(Private)* | `Python` `OpenAI API` | 다중 기능 모듈을 결합한 통합 AI 챗봇 플랫폼 |
+| **discord_protect** *(Private)* | `Python` `Py-cord` | 서버 이상 징후 탐지 및 보안 방어용 디스코드 봇 |
+| **Orbit** *(Private)* | `Python` `Py-cord` | 디스코드 서버 백업, 복구 및 상태 보존 매니저 |
+| **Vanguard** *(Private)* | `Python` `Discord API` | 디스코드 서버 운영 개입 및 사용자 신고 처리 자동화 시스템 |
+| **Persona_Diary** *(Private)* | `Electron` `JavaScript` `Python` | AI 기반 감정 기록 및 캘린더 다이어리 애플리케이션 |
+| **pycord_MCP** *(Private)* | `Python` `MCP` | Discord 봇 개발 및 제어를 위한 Model Context Protocol 서버 실험 프로젝트 |
+| **[DiscordRPCforMac](https://github.com/SKR6582/DiscordRPCforMac)** | `macOS` `Discord RPC` | macOS용 Discord Rich Presence 프로젝트 저장소 (현재 README·MIT 라이선스만 포함) |
 
 ### 4. Computer Vision, ML & Developer Tools
 
 | Repository | Tech Stack | Description |
 | :--- | :--- | :--- |
 | **[Virtual_Keyboard](https://github.com/SKR6582/Virtual_Keyboard)** | `Python` `Computer Vision` `ML` | 카메라와 기계학습을 활용한 비접촉 가상 키보드 프로젝트 |
-| **[keychain_cli](https://github.com/SKR6582/keychain_cli)** | `Python` | 소스코드 내 민감 키 및 보안 위협 요소를 자동 탐지하는 CLI 스캐너 |
-| **[mass-produced-shorts-skipper](https://github.com/SKR6582/mass-produced-shorts-skipper)** | `Python` `JavaScript` `XGBoost` | 기계학습 분류 모델을 활용해 양산형 숏폼 영상을 자동 필터링·스킵하는 확장 도구 |
-| **[prompt-depth-analysis](https://github.com/SKR6582/prompt-depth-analysis)** | `Python` | 프롬프트 품질에 따른 LLM 출력 깊이 변화 분석 연구 저장소 |
+| **[barcode_project](https://github.com/SKR6582/barcode_project)** | `JavaScript` `MediaPipe` `OpenCV.js` `Python` | 카메라로 손을 인식해 4칸 가상 키보드를 조작하는 웹 앱. 숫자 타자 게임과 리듬 게임, 로컬 기록·순위 서버(Python·SQLite)를 포함합니다. |
+| **keychain_cli** *(Private)* | `Python` | 소스코드 내 민감 키 및 보안 위협 요소를 자동 탐지하는 CLI 스캐너 |
+| **mass-produced-shorts-skipper** *(Private)* | `Python` `JavaScript` `XGBoost` | 기계학습 분류 모델을 활용해 양산형 숏폼 영상을 자동 필터링·스킵하는 확장 도구 |
+| **prompt-depth-analysis** *(Private)* | `Python` | 프롬프트 품질에 따른 LLM 출력 깊이 변화 분석 연구 저장소 |
+
+### 5. Game Development & Interactive
+
+| Repository | Tech Stack | Description |
+| :--- | :--- | :--- |
+| **[GDC2026](https://github.com/SKR6582/GDC2026)** | `TypeScript` `React` `Three.js` `Electron` `Python` | 게임개발동아리 2026 프로젝트 모음 — 3D 시험장 감독 시뮬레이션(AItestkill), KBO 야구 시뮬레이션, 픽셀 액션·퍼즐 RPG(Pencil·Pencil2), 3D 서브웨이 시뮬레이터, 리듬 게임 |
 
 ---
 
